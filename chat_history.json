@@ -1,0 +1,94 @@
+[
+    {
+        "role": "bot",
+        "content": "Chat cleared 😊 How can I help you?"
+    },
+    {
+        "role": "user",
+        "content": "tomorrow is my exams"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **fear** (91.8%)\n\nTip: Try the 5-4-3-2-1 grounding technique."
+    },
+    {
+        "role": "user",
+        "content": "tomorrow is my presentation"
+    },
+    {
+        "role": "bot",
+        "content": "I'm listening. Would you like to share more?"
+    },
+    {
+        "role": "user",
+        "content": "This made my day, I’m so excited"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **joy** (99.8%)\n\nThat's wonderful! 😊"
+    },
+    {
+        "role": "user",
+        "content": "I miss my old days"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **sadness** (96.0%)\n\nTip: Go for a short walk outside – fresh air can help."
+    },
+    {
+        "role": "user",
+        "content": "Why does this always happen to me?"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **sadness** (85.7%)\n\nTip: Take deep breaths – inhale for 4 seconds, hold for 4, exhale for 4."
+    },
+    {
+        "role": "user",
+        "content": "This is so frustrating, I hate it"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **anger** (92.1%)\n\nIt's normal to feel angry. Try to pause before reacting."
+    },
+    {
+        "role": "user",
+        "content": "This bond means a lot to me"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **joy** (99.1%)\n\nKeep spreading the positive vibes!"
+    },
+    {
+        "role": "user",
+        "content": "This news shocked me"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **surprise** (92.4%)\n\nWow! That sounds unexpected!"
+    },
+    {
+        "role": "user",
+        "content": "We just came back from the funeral"
+    },
+    {
+        "role": "bot",
+        "content": "I'm really sorry you're going through this. You're not alone.\n\nConsider a grief support group or counselor."
+    },
+    {
+        "role": "user",
+        "content": "I feel scared yet hopeful"
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **fear** (95.8%)\n\nFeeling scared is natural. This feeling will pass."
+    },
+    {
+        "role": "user",
+        "content": "Lately I feel very empty and tired. Nothing excites me the way it used to, and I keep thinking about the past. I try to stay strong, but some days it becomes really hard."
+    },
+    {
+        "role": "bot",
+        "content": "It seems you're feeling **sadness** (99.5%)\n\nI'm really sorry you're feeling this way. You're not alone in this."
+    }
+]

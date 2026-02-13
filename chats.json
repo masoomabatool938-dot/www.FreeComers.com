@@ -1,0 +1,258 @@
+{
+    "ahad": {
+        "Chat 1": [
+            {
+                "role": "assistant",
+                "content": "Hello \u00f0\u0178\u02dc\u0160 How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "im feeling sad"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\nI'm really sorry you're feeling this way. You're not alone."
+            },
+            {
+                "role": "user",
+                "content": "im feeling happy"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **joy**."
+            }
+        ],
+        "Chat 2": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "feeling sad"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**."
+            }
+        ]
+    },
+    "user": {
+        "Chat 1": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "Today I feel emotionally drained and unmotivated. I am unable to focus on my work, and even small tasks feel overwhelming. I don\u2019t feel like talking to anyone, and my mind feels heavy with constant overthinking. It feels like everything is slipping out of control."
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**."
+            },
+            {
+                "role": "user",
+                "content": "Today I feel really positive and full of energy. I am enjoying even the small moments, and everything feels lighter and more hopeful. I feel motivated to work, talk to people, and make the most of my day. There\u2019s a calm happiness inside me that makes everything feel better."
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **joy**."
+            }
+        ],
+        "Chat 2": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "i am feeling like i can't do anyhing"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** Take a slow breath and be gentle with yourself."
+            }
+        ],
+        "Chat 3": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "i am feeling weird and hopeless"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** Take a slow breath and be gentle with yourself."
+            }
+        ],
+        "Chat 4": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "i am feeling good today as my lab went well"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **joy**.\n\n\ud83d\udca1 **Tip:** Take a slow breath and be gentle with yourself."
+            }
+        ],
+        "Chat 5": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "my lab went well today"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **joy**.\n\n\ud83d\udca1 **Tip:** That's wonderful to hear! When you're feeling this joy, try to savor it by taking a few deep breaths and consciously noticing what's making you happy. You might even consider writing down a few of those happy thoughts to revisit later."
+            },
+            {
+                "role": "user",
+                "content": "Lately, I feel empty and exhausted, both mentally and emotionally. Nothing excites me anymore, and I struggle to find meaning in my daily routine. Even when I\u2019m surrounded by people, I still feel alone. There\u2019s a constant heaviness in my chest that I can\u2019t seem to shake off."
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** It's okay to feel sad. Try taking a few slow, deep breaths; sometimes just focusing on your breath can bring a little calm."
+            }
+        ],
+        "Chat 6": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "Lately, I feel empty and exhausted, both mentally and emotionally. Nothing excites me anymore, and I struggle to find meaning in my daily routine. Even when I\u2019m surrounded by people, I still feel alone. There\u2019s a constant heaviness in my chest that I can\u2019t seem to shake off."
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel sad right now. When you're feeling down, try to do one small thing that usually brings you a little bit of comfort, like listening to a favorite song, stepping outside for a few minutes, or having a warm drink. Even a tiny act of self"
+            },
+            {
+                "role": "user",
+                "content": "my grandfather died"
+            },
+            {
+                "role": "assistant",
+                "content": "I'm really sorry for your loss. I'm here for you \ud83d\udc99"
+            }
+        ],
+        "Chat 7": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "Lately, I feel empty and exhausted, both mentally and emotionally. Nothing excites me anymore, and I struggle to find meaning in my daily routine. Even when I\u2019m surrounded by people, I still feel alone. There\u2019s a constant heaviness in my chest that I can\u2019t seem to shake off."
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel sad sometimes. When you're feeling this way, try to do one small thing that usually brings you a little bit of comfort. It could be listening to a favorite song, having a warm drink, or stepping outside for a few minutes of fresh air. These small acts can offer a gentle moment of peace amidst difficult feelings."
+            },
+            {
+                "role": "user",
+                "content": "i have exam tomorrow . i am afraid"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **fear**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel fear right now. When that feeling arises, try taking three slow, deep breaths, focusing only on the air entering and leaving your body. This simple act can help ground you in the present moment. You're not alone in this."
+            }
+        ],
+        "Chat 8": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "i am feeling weird and hopeless"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel sad sometimes. When you're feeling this way, try to do one small thing that usually brings you a little comfort, like listening to a favorite song, enjoying a warm drink, or stepping outside for a few minutes of fresh air. Even a tiny act of self-kindness can make a difference. Remember, it's okay to not be okay."
+            }
+        ],
+        "Chat 9": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            }
+        ],
+        "Chat 10": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "today there was a misunderstanding between me and my friend on a small mattre"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **anger**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel anger. When it flares up, try taking three slow, deep breaths, inhaling through your nose and exhaling through your mouth. Focus on the sensation of the air moving in and out. This simple act can help create a little space between you and the intense feeling, giving you a moment to choose your next step."
+            },
+            {
+                "role": "user",
+                "content": "okay i am feeling love"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **joy**.\n\n\ud83d\udca1 **Tip:** That's wonderful to hear! When you're feeling joy, try to really soak it in. Notice what's making you happy and savor those feelings. Maybe do something small that amplifies this feeling, like listening to your favorite song or sharing a smile with someone. Enjoy this beautiful moment!"
+            }
+        ],
+        "Chat 11": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "today is my ai project evaluation "
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **neutral**.\n\n\ud83d\udca1 **Tip:** It's okay to feel neutral. Sometimes, just acknowledging that feeling without judgment can be helpful. Perhaps try a simple grounding exercise, like focusing on your breath for a minute or two. You could also engage in a gentle activity you enjoy, even if it's something small."
+            }
+        ],
+        "Chat 12": [
+            {
+                "role": "assistant",
+                "content": "Hello \ud83d\ude0a How are you feeling today?"
+            },
+            {
+                "role": "user",
+                "content": "i am feeling tired and hopeless"
+            },
+            {
+                "role": "assistant",
+                "content": "It seems you're feeling **sadness**.\n\n\ud83d\udca1 **Tip:** It's completely understandable to feel sadness. When you're feeling this way, try to gently move your body for a short while, even just a 10-minute walk outside. The fresh air and gentle movement can sometimes offer a small shift in perspective. Be kind to yourself during this time."
+            }
+        ]
+    }
+}
